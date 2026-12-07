@@ -37,11 +37,13 @@ jobs:
             --exclude ".gitignore" \
             --exclude "README.md"
 
-      - name: Invalidate CloudFront cache
+      - name: Trigger AWS Amplify deployment
         run: |
-          aws cloudfront create-invalidation \
-            --distribution-id E16VA8O8KF0H20 \
-            --paths "/*"
+          aws amplify start-deployment \
+            --app-id d30vkfxoz9ztim \
+            --branch-name master \
+            --source-url s3://normanlimxk.com/ \
+            --source-url-type BUCKET_PREFIX
 
       - name: Tag successful deployment
         if: ${{ inputs.rollback_tag == '' }}
