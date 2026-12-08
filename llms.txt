@@ -1,0 +1,35 @@
+# Norman Lim (Lim Xing Kang Norman)
+
+> Technical leader in Agentic AI and Kubernetes. Vice President, Platform Engineering at DBS Bank in Singapore, with 10+ years of experience scaling data, ML, and container platforms across air-gapped on-premise clusters and public cloud.
+
+## Canonical Profile
+- Website: https://normanlim.com/
+- LinkedIn: https://www.linkedin.com/in/norman-lim-600a83118/
+- GitHub: https://github.com/frenoid
+
+## Core Focus Areas
+- Production Agentic AI platforms, LLMOps, Model Context Protocol (MCP), sovereign inference (vLLM, llama.cpp), and RAG architecture
+- Enterprise Kubernetes & OpenShift platform engineering, air-gapped cluster upgrades, GitOps (ArgoCD), and FinOps observability (Prometheus, Thanos)
+- Cloud & big data infrastructure across AWS, Azure, GCP, Terraform, Apache Spark, Trino/Presto, and Airflow
+
+## Credentials
+- Certified Kubernetes Administrator (CKA)
+- Certified Kubernetes Application Developer (CKAD)
+- Certified Kubernetes Security Specialist (CKS)
+- AWS Certified Solutions Architect - Professional
+- M.Tech in Computer Software Engineering, National University of Singapore (NUS)
+- B.Soc.Sci. in Quantitative Economics, National University of Singapore (NUS)
+
+## Selected Writing
+- [The 95% Idle Compute Tax: Solving the AI Agent Density Problem with Agent Substrate](https://www.linkedin.com/pulse/95-idle-compute-tax-solving-ai-agent-density-problem-substrate-lim-l7ihe/): Decoupling persistent AI agent state from active Kubernetes compute to eliminate 90-95% idle pod waste.
+- [Why AI Agents Need Brakes, Not Just Faster Engines](https://www.linkedin.com/pulse/why-ai-agents-need-brakes-just-faster-engines-norman-lim-lqsbc/): Designing guardrails and operational trust for autonomous agents in regulated enterprises.
+- [The Day the AI Stopped: Why "Rented Intelligence" Is A Corporate Risk](https://www.linkedin.com/pulse/day-ai-stopped-why-rented-intelligence-corporate-risk-norman-lim-kq3ic/): Why owning sovereign AI inference infrastructure matters for business resilience.
+- [From Paragraphs to Graphs: Architecting the Memory Layer for Autonomous Agents](https://www.linkedin.com/pulse/from-paragraphs-graphs-architecting-memory-layer-autonomous-lim-dlg3c/): Matching retrieval primitives to hierarchical, relational, and quantitative data shapes.
+- [How I Built an MCP Server for $10 and Solved Enterprise Observability](https://www.linkedin.com/pulse/how-i-built-mcp-server-10-solved-enterprise-norman-lim-jvk1c/): Building a Model Context Protocol server for Apache YuniKorn Kubernetes scheduling visibility.
+
+## Open Source & Prototypes
+- [yunikorn-mcp-server](https://github.com/frenoid/yunikorn-mcp-server): Exposes Apache YuniKorn queues, partitions, applications, and nodes to AI agents via MCP.
+- [agent-substrate-density-demo](https://github.com/frenoid/agent-substrate-density-demo): Go reference demo multiplexing stateful AI agent actors over warm Kubernetes workers.
+- [rag-the-right-way](https://github.com/frenoid/rag-the-right-way): Retrieval patterns matched to document trees, relational graphs, and enterprise tables.
+- [kubernetes-mcp-server-helmchart](https://github.com/frenoid/kubernetes-mcp-server-helmchart): Production Helm chart for deploying the Kubernetes MCP Server.
+- [agentic-ai-examples](https://github.com/frenoid/agentic-ai-examples): Practical comparisons of Agentic AI frameworks and enterprise workflow patterns.
