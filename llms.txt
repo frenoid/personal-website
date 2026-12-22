@@ -21,6 +21,7 @@
 - B.Soc.Sci. in Quantitative Economics, National University of Singapore (NUS)
 
 ## Selected Writing
+- [Stop Writing Guardrails in System Prompts: A GitOps Policy Plane for AI Agents](https://www.linkedin.com/pulse/stop-writing-guardrails-system-prompts-gitops-policy-plane-norman-lim-ybitc/): Moving AI agent governance out of system prompts into a deterministic GitOps-driven OPA and agentgateway policy plane.
 - [The 95% Idle Compute Tax: Solving the AI Agent Density Problem with Agent Substrate](https://www.linkedin.com/pulse/95-idle-compute-tax-solving-ai-agent-density-problem-substrate-lim-l7ihe/): Decoupling persistent AI agent state from active Kubernetes compute to eliminate 90-95% idle pod waste.
 - [Why AI Agents Need Brakes, Not Just Faster Engines](https://www.linkedin.com/pulse/why-ai-agents-need-brakes-just-faster-engines-norman-lim-lqsbc/): Designing guardrails and operational trust for autonomous agents in regulated enterprises.
 - [The Day the AI Stopped: Why "Rented Intelligence" Is A Corporate Risk](https://www.linkedin.com/pulse/day-ai-stopped-why-rented-intelligence-corporate-risk-norman-lim-kq3ic/): Why owning sovereign AI inference infrastructure matters for business resilience.
@@ -28,6 +29,7 @@
 - [How I Built an MCP Server for $10 and Solved Enterprise Observability](https://www.linkedin.com/pulse/how-i-built-mcp-server-10-solved-enterprise-norman-lim-jvk1c/): Building a Model Context Protocol server for Apache YuniKorn Kubernetes scheduling visibility.
 
 ## Open Source & Prototypes
+- [agent-substrate-opa-gitops-demo](https://github.com/frenoid/agent-substrate-opa-gitops-demo): Deterministic, out-of-band AI agent governance using OPA, agentgateway, and a GitOps policy delivery loop on kind.
 - [yunikorn-mcp-server](https://github.com/frenoid/yunikorn-mcp-server): Exposes Apache YuniKorn queues, partitions, applications, and nodes to AI agents via MCP.
 - [agent-substrate-density-demo](https://github.com/frenoid/agent-substrate-density-demo): Go reference demo multiplexing stateful AI agent actors over warm Kubernetes workers.
 - [rag-the-right-way](https://github.com/frenoid/rag-the-right-way): Retrieval patterns matched to document trees, relational graphs, and enterprise tables.

@@ -53,7 +53,7 @@
           "name": "Norman Lim | Agentic AI & Kubernetes Leader",
           "isPartOf": { "@id": "https://normanlim.com/#website" },
           "mainEntity": { "@id": "https://normanlim.com/#person" },
-          "dateModified": "2026-12-08"
+          "dateModified": "2026-12-22"
         },
         {
           "@type": "Person",
@@ -83,6 +83,7 @@
             "Kubernetes",
             "Platform Engineering",
             "Model Context Protocol (MCP)",
+            "Open Policy Agent (OPA)",
             "LLMOps",
             "MLOps",
             "OpenShift",
@@ -128,6 +129,14 @@
             {
               "@type": "Article",
               "position": 1,
+              "headline": "Stop Writing Guardrails in System Prompts: A GitOps Policy Plane for AI Agents",
+              "url": "https://www.linkedin.com/pulse/stop-writing-guardrails-system-prompts-gitops-policy-plane-norman-lim-ybitc/",
+              "datePublished": "2026-12-22",
+              "author": { "@id": "https://normanlim.com/#person" }
+            },
+            {
+              "@type": "Article",
+              "position": 2,
               "headline": "The 95% Idle Compute Tax: Solving the AI Agent Density Problem with Agent Substrate",
               "url": "https://www.linkedin.com/pulse/95-idle-compute-tax-solving-ai-agent-density-problem-substrate-lim-l7ihe/",
               "datePublished": "2026-12-08",
@@ -135,7 +144,7 @@
             },
             {
               "@type": "Article",
-              "position": 2,
+              "position": 3,
               "headline": "Why AI Agents Need Brakes, Not Just Faster Engines",
               "url": "https://www.linkedin.com/pulse/why-ai-agents-need-brakes-just-faster-engines-norman-lim-lqsbc/",
               "datePublished": "2026-08-11",
@@ -143,7 +152,7 @@
             },
             {
               "@type": "Article",
-              "position": 3,
+              "position": 4,
               "headline": "The Day the AI Stopped: Why Rented Intelligence Is A Corporate Risk",
               "url": "https://www.linkedin.com/pulse/day-ai-stopped-why-rented-intelligence-corporate-risk-norman-lim-kq3ic/",
               "datePublished": "2026-06-23",
@@ -151,7 +160,7 @@
             },
             {
               "@type": "Article",
-              "position": 4,
+              "position": 5,
               "headline": "From Paragraphs to Graphs: Architecting the Memory Layer for Autonomous Agents",
               "url": "https://www.linkedin.com/pulse/from-paragraphs-graphs-architecting-memory-layer-autonomous-lim-dlg3c/",
               "datePublished": "2026-06-02",
@@ -159,7 +168,7 @@
             },
             {
               "@type": "Article",
-              "position": 5,
+              "position": 6,
               "headline": "How I Built an MCP Server for $10 and Solved Enterprise Observability",
               "url": "https://www.linkedin.com/pulse/how-i-built-mcp-server-10-solved-enterprise-norman-lim-jvk1c/",
               "datePublished": "2026-05-04",
@@ -729,12 +738,11 @@
         /* Open Source Section */
         .repo-grid {
             display: grid;
-            grid-template-columns: repeat(6, minmax(0, 1fr));
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             gap: 1.25rem;
         }
 
         .repo-card {
-            grid-column: span 2;
             display: flex;
             flex-direction: column;
             background: var(--bg-surface);
@@ -743,11 +751,6 @@
             padding: 1.5rem;
             box-shadow: var(--inset-specular);
             transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-        }
-
-        /* Top 2 flagship repos span half width each for a balanced 2 + 3 layout */
-        .repo-card.repo-wide {
-            grid-column: span 3;
         }
 
         .repo-card:hover {
@@ -1058,10 +1061,6 @@
             .repo-grid {
                 grid-template-columns: repeat(2, minmax(0, 1fr));
             }
-            .repo-card,
-            .repo-card.repo-wide {
-                grid-column: span 1;
-            }
             .experience-item {
                 grid-template-columns: 1fr;
                 gap: 1rem;
@@ -1211,7 +1210,7 @@
                     <p class="section-lead">Architecture notes on running autonomous agents, MCP observability, and sovereign inference in production.</p>
                 </div>
                 <div class="filter-bar" role="group" aria-label="Filter articles by topic">
-                    <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (5)</button>
+                    <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All (6)</button>
                     <button type="button" class="filter-btn" data-filter="agentic-ai" aria-pressed="false">Agentic AI</button>
                     <button type="button" class="filter-btn" data-filter="kubernetes" aria-pressed="false">Kubernetes</button>
                     <button type="button" class="filter-btn" data-filter="architecture" aria-pressed="false">Enterprise AI</button>
@@ -1219,7 +1218,63 @@
             </div>
 
             <div class="writing-grid" id="writing-grid">
-                <article class="writing-card featured" data-tags="agentic-ai kubernetes">
+                <article class="writing-card featured" data-tags="agentic-ai kubernetes architecture">
+                    <a
+                        href="https://www.linkedin.com/pulse/stop-writing-guardrails-system-prompts-gitops-policy-plane-norman-lim-ybitc/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="writing-media"
+                    >
+                        <img
+                            src="assets/gitops-policy-plane.webp"
+                            alt="Diagram comparing probabilistic system prompt guardrails against deterministic OPA and agentgateway policy enforcement"
+                            width="960"
+                            height="540"
+                            loading="lazy"
+                        >
+                    </a>
+                    <div class="writing-body">
+                        <div class="writing-meta">
+                            <span class="meta-featured">LATEST</span>
+                            <span>&middot;</span>
+                            <time datetime="2026-12-22">DEC 2026</time>
+                            <span>&middot;</span>
+                            <span>KUBERNETES &middot; AGENTIC AI &middot; GOVERNANCE</span>
+                        </div>
+                        <h3 class="writing-title">
+                            <a
+                                href="https://www.linkedin.com/pulse/stop-writing-guardrails-system-prompts-gitops-policy-plane-norman-lim-ybitc/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Stop Writing Guardrails in System Prompts: A GitOps Policy Plane for AI Agents
+                            </a>
+                        </h3>
+                        <p class="writing-excerpt">
+                            Prompt rules are probabilistic suggestions, not security controls. Moving authorization out of the agent sandbox into a GitOps-driven OPA and agentgateway policy plane enforces deterministic, fail-closed MCP tool governance at Kubernetes fleet scale.
+                        </p>
+                        <div class="writing-footer">
+                            <a
+                                href="https://www.linkedin.com/pulse/stop-writing-guardrails-system-prompts-gitops-policy-plane-norman-lim-ybitc/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="text-link"
+                            >
+                                Read on LinkedIn <span aria-hidden="true">&nearr;</span>
+                            </a>
+                            <a
+                                href="https://github.com/frenoid/agent-substrate-opa-gitops-demo"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="repo-pill"
+                            >
+                                Code: agent-substrate-opa-gitops-demo &nearr;
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="writing-card" data-tags="agentic-ai kubernetes">
                     <a
                         href="https://www.linkedin.com/pulse/95-idle-compute-tax-solving-ai-agent-density-problem-substrate-lim-l7ihe/"
                         target="_blank"
@@ -1236,8 +1291,6 @@
                     </a>
                     <div class="writing-body">
                         <div class="writing-meta">
-                            <span class="meta-featured">LATEST</span>
-                            <span>&middot;</span>
                             <time datetime="2026-12-08">DEC 2026</time>
                             <span>&middot;</span>
                             <span>KUBERNETES &middot; AGENTIC AI</span>
@@ -1487,10 +1540,28 @@
 
             <div class="repo-grid">
                 <a
+                    href="https://github.com/frenoid/agent-substrate-opa-gitops-demo"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="repo-card"
+                >
+                    <div class="repo-top">
+                        <h3 class="repo-name">agent-substrate-opa-gitops-demo</h3>
+                    </div>
+                    <p class="repo-desc">
+                        Demonstrates deterministic, out-of-band governance for autonomous AI agents on Agent Substrate using Open Policy Agent (OPA), agentgateway, and a local GitOps policy delivery loop on kind.
+                    </p>
+                    <div class="repo-meta">
+                        <span>OPA Rego &middot; Kubernetes &middot; GitOps</span>
+                        <span class="repo-arrow">View Repo &nearr;</span>
+                    </div>
+                </a>
+
+                <a
                     href="https://github.com/frenoid/yunikorn-mcp-server"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="repo-card repo-wide"
+                    class="repo-card"
                 >
                     <div class="repo-top">
                         <h3 class="repo-name">yunikorn-mcp-server</h3>
@@ -1509,7 +1580,7 @@
                     href="https://github.com/frenoid/agent-substrate-density-demo"
                     target="_blank"
                     rel="noopener noreferrer"
-                    class="repo-card repo-wide"
+                    class="repo-card"
                 >
                     <div class="repo-top">
                         <h3 class="repo-name">agent-substrate-density-demo</h3>
