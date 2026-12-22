@@ -628,6 +628,8 @@
             aspect-ratio: auto;
             height: 100%;
             min-height: 280px;
+            background: #FFFFFF;
+            padding: 0.5rem;
         }
 
         .writing-media img {
@@ -636,6 +638,10 @@
             object-fit: cover;
             display: block;
             transition: transform 0.35s ease;
+        }
+
+        .writing-card.featured .writing-media img {
+            object-fit: contain;
         }
 
         .writing-card:hover .writing-media img {
