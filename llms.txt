@@ -1,4 +1,4 @@
-# Norman Lim (Lim Xing Kang Norman)
+# Norman Lim (Lim Xing Kang Norman / Norman Lim Xing Kang)
 
 > Technical leader in Agentic AI and Kubernetes. Vice President, Platform Engineering at DBS Bank in Singapore, with 10+ years of experience scaling data, ML, and container platforms across air-gapped on-premise clusters and public cloud.
 
@@ -6,6 +6,8 @@
 - Website: https://normanlim.com/
 - LinkedIn: https://www.linkedin.com/in/norman-lim-600a83118/
 - GitHub: https://github.com/frenoid
+- Docker Hub: https://hub.docker.com/u/frenoid
+- Archive Blog: https://normansdeepdive.wordpress.com/
 
 ## Core Focus Areas
 - Production Agentic AI platforms, LLMOps, Model Context Protocol (MCP), sovereign inference (vLLM, llama.cpp), and RAG architecture
